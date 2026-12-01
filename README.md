@@ -1,28 +1,28 @@
 # Can an AI agent spot small businesses ready to buy, from what they post?
 
-**In one line:** simple rules cut the posts read per real buyer from 3.9 to 1.9. An AI agent then reads what's left to sort buyers from jokes and happy customers.
+**In one line:** yes, on test posts. The agent found all 54 real buyers among 240 posts with one false alarm, so a salesperson reads 1.0 posts per buyer instead of 3.9.
 
 Owners often say in public when their books are a mess, when they are switching tools, or when they just raised money. This project builds a small agent that spots those posts for Tallybook, a made-up AI bookkeeping startup. It uses 240 made-up LinkedIn and X posts where I know who the real buyers are, so every method can be checked. Nothing is sent to anyone: the agent hands a ranked list to a person.
 
 ## What I found
 
 - **A keyword alert drowns you:** it caught all 54 real buyers, but flagged 208 posts. That is almost 4 posts to read for every buyer
-- **Six simple rules halve the work:** dropping students, recruiters, job seekers, other vendors and big companies cut it to 101 posts, with no real buyer lost
-- **What is left needs judgment:** the 47 false alarms after the rules are jokes about tax season and owners whose books are already sorted. Only reading the post tells them apart, which is the agent's job
-- **The agent's results are added after its first live run** (see "Run the agent yourself" below)
+- **Six simple rules halve the work:** dropping students, recruiters, job seekers, other vendors and big companies cut it to 101 posts, with no buyer lost
+- **The agent clears almost all of the rest:** of the 47 false alarms left after the rules, it set aside 46. These were jokes about tax season and owners whose books are already sorted
+- **It also says why:** each lead comes with the type of signal, a one-line reason and a friendly first line for a reply. It named the right type of signal for all 54 buyers
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/01_posts_read_per_buyer_dark.png">
-  <img alt="Simple rules halve the posts a salesperson reads to find each buyer" src="charts/01_posts_read_per_buyer.png">
+  <img alt="The agent cut reading to 1.0 posts per real buyer, against 3.9 for a keyword alert" src="charts/01_posts_read_per_buyer.png">
 </picture>
 
-**How to read it:** each bar is how many flagged posts a salesperson reads to find one real buyer. Shorter is better, and 1.0 would mean no wasted reads.
+**How to read it:** each bar is how many flagged posts a salesperson reads to find one real buyer. Shorter is better, and 1.0 means almost nothing is wasted.
 
 ## What I'd do
 
 1. **Start with rules, not AI.** Remove the obvious non-buyers first; it is free and loses no one
 2. **Let the agent read only what is left,** and score each post on pain, intent, fit and urgency, with a one-line reason
-3. **Keep a person in the loop.** The agent drafts a friendly first line, and a salesperson decides who to contact
+3. **Test it on real posts before trusting it.** These made-up posts are easier than real ones, so check a few hundred real posts by hand first, and keep a person deciding who to contact
 
 ## Words used here
 
@@ -45,13 +45,17 @@ Owners often say in public when their books are a mess, when they are switching 
 | Keywords plus rules | Drops authors whose headline or post marks them as students, recruiters, job seekers, vendors, accountants selling services or very large companies (`EXCLUDE_HEADLINE`, `EXCLUDE_TEXT`) |
 | Rules plus agent | Every post that passes the rules (117 of 240) is read by Claude against a rubric (`PROMPT`) and gets a buyer flag, a 0 to 100 score, a signal type, a one-line reason and a suggested first line. Scores of 70 or more go on the lead list |
 
-### Results so far
+### Results
 
 | Method | Flagged | Buyers found (of 54) | False alarms | Posts read per buyer |
 |---|---|---|---|---|
 | Keyword alert | 208 | 54 | 154 | 3.85 |
 | Keywords plus rules | 101 | 54 | 47 | 1.87 |
-| Rules plus agent | pending first live run | | | |
+| Rules plus agent (score 70+) | 55 | 54 | 1 | 1.02 |
+
+The agent run used `claude-haiku-5-5` on the 117 posts that pass the rules: about 53,000 input and 18,000 output tokens in total, a few minutes end to end. Every real buyer scored 70 or more; the median non-buyer scored 8. The signal type it chose matched the planted one for all 54 buyers.
+
+The one false alarm is a cafe owner joking about a shoebox of receipts, ending "(Asking for a friend. The friend is me.)". It is labelled a joke, but a person could fairly read it as real pain. See every lead with its reason and suggested first line in [results/lead_digest.md](results/lead_digest.md).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/02_false_alarms_left_dark.png">
@@ -107,7 +111,7 @@ python -m pytest tests
 
 ### Limits
 
-- The posts are made up and template-based, so the rules work better here than they would on real posts
+- The posts are made up and template-based, so both the rules and the agent do better here than they would on real posts. Treat 54 of 54 as proof the method works, not as a real-world hit rate
 - The true labels are mine; on real posts, buyer intent is often unclear even to a person
 - The agent's lead list should be checked by a person before anyone is contacted
 
