@@ -1,0 +1,241 @@
+post_id,platform,author,headline,posted,text,true_signal,true_buyer
+P001,LinkedIn,Amara Lopez,Accounting student,2026-11-22,Finished my accounting midterm. Debits and credits finally make sense! Curious what others think.,student,0
+P002,X,Tunde Moreau,"Head of Growth, BooksBot",2026-11-13,"Tired of tax season stress? BooksBot automates receipts, reconciliation and reporting. Free trial for small businesses. Thoughts?",vendor_ad,0
+P003,X,Grace Moreau,"Head of Growth, CountWise",2026-11-06,"Tired of tax season stress? CountWise automates receipts, reconciliation and reporting. Free trial for small businesses.",vendor_ad,0
+P004,LinkedIn,Tunde Mensah,"Owner, Riverbend Dental",2026-11-15,"Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off. Curious what others think.",off_topic,0
+P005,LinkedIn,Kofi Okoro,"Owner, Greenleaf Landscaping",2026-11-15,"Opened our second location this month. Exciting, and also our bookkeeping just doubled overnight. Time to fix our back office. Thoughts?",growth,1
+P006,LinkedIn,Luca Reyes,"Owner, Little Oak Daycare",2026-11-25,"Three months of receipts in a shoebox and our tax deadline is in six weeks. Never again. Running Little Oak Daycare is the fun part, the bookkeeping is not. #accounting",pain,1
+P007,LinkedIn,Ivan Nguyen,"CPA, Summit Ledger Partners",2026-11-21,Tax season is coming. Message me to book your personal return before February fills up. (Asking for a friend. The friend is me.),accountant_selling,0
+P008,X,Luca Adeyemi,"Owner, Ironside Fitness",2026-11-14,"Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup. #smallbusiness",growth,1
+P009,LinkedIn,Diego Okoro,"Head of Growth, BooksBot",2026-11-23,"Tired of tax season stress? BooksBot automates receipts, reconciliation and reporting. Free trial for small businesses. #accounting",vendor_ad,0
+P010,LinkedIn,Maya Lopez,Marketing Manager,2026-11-08,Accountants in April are a different species. Respect. #accounting,joke,0
+P011,LinkedIn,Marco Haddad,"Senior Recruiter, Finance & Accounting",2026-11-14,"Hiring: Senior Accountant, hybrid in Toronto. QuickBooks and month-end experience a must. DM me.",recruiter,0
+P012,X,Ivan Kim,"Owner, Atlas Mobile Repair",2026-11-06,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. Thoughts?",already_solved,0
+P013,LinkedIn,Sam Osei,"Founder, Northside Physio",2026-11-06,We have outgrown QuickBooks. Month-end takes our office manager a full week. Open to suggestions on what to switch to. Curious what others think.,switching,1
+P014,X,Wei Mensah,Accounting student,2026-11-28,Finished my accounting midterm. Debits and credits finally make sense!,student,0
+P015,X,Grace Haddad,"Managing Partner, Clearbook Advisors",2026-11-23,Tax season starts in eight weeks and half our clients still send receipts by email photo. There has to be a better workflow for small firms. #smallbusiness,firm_overload,1
+P016,X,Sam Clarke,Accounting student,2026-11-21,Finished my accounting midterm. Debits and credits finally make sense!,student,0
+P017,X,Diego Chen,Product Designer,2026-11-20,Nothing like tax season to make you appreciate a shoebox full of receipts lol (Asking for a friend. The friend is me.),joke,0
+P018,LinkedIn,Tunde Bell,Product Designer,2026-11-07,My love language is a fully reconciled bank account.,joke,0
+P019,LinkedIn,Kofi Osei,"Head of Growth, LedgerLeap",2026-11-29,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with LedgerLeap today! #accounting,vendor_ad,0
+P020,LinkedIn,Diego Rahman,Marketing Manager,2026-11-03,Nothing like tax season to make you appreciate a shoebox full of receipts lol #founders,joke,0
+P021,LinkedIn,Rosa Haddad,Marketing Manager,2026-11-28,Accountants in April are a different species. Respect. #accounting,joke,0
+P022,X,Rosa Silva,Accounting student,2026-11-05,Finished my accounting midterm. Debits and credits finally make sense! Thoughts?,student,0
+P023,X,Hannah Chen,Bookkeeper | Open to work,2026-11-28,"Excited to share that I'm looking for my next bookkeeping role! Five years of QuickBooks and Xero experience, open to remote.",job_seeker,0
+P024,LinkedIn,Tom Mensah,"Owner, Riverbend Dental",2026-11-10,Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 36-person shop.,pain,1
+P025,LinkedIn,Aisha Haddad,"CPA, Kim Tax & Advisory",2026-11-29,Small business owners: I still have room for three new bookkeeping clients this year. Send me a note.,accountant_selling,0
+P026,X,Priya Chen,"Founder, Fernwood Pet Grooming",2026-11-25,We have outgrown spreadsheets. Month-end takes our office manager a full week. Open to suggestions on what to switch to. #founders,switching,1
+P027,X,Ivan Mensah,Marketing Manager,2026-11-26,Nothing like tax season to make you appreciate a shoebox full of receipts lol Curious what others think.,joke,0
+P028,LinkedIn,Jordan Costa,"CPA, Summit Ledger Partners",2026-11-26,Small business owners: I still have room for three new bookkeeping clients this year. Send me a note.,accountant_selling,0
+P029,X,Kofi Kim,"Managing Partner, Okoro & Bell CPA",2026-11-29,Our firm took on 45 new small business clients this year and we are drowning in month-end cleanup. How are other firms handling the volume?,firm_overload,1
+P030,X,Sam Lopez,"Head of Growth, LedgerLeap",2026-11-05,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with LedgerLeap today!,vendor_ad,0
+P031,X,Maya Chen,"VP Finance Transformation, Global Manufacturing Group",2026-11-04,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team.",enterprise,0
+P032,LinkedIn,Kofi Silva,"Managing Partner, Okoro & Bell CPA",2026-11-20,"Can't find bookkeepers to hire, and client work keeps growing. Seriously looking at automation for the routine categorizing. Firms who did this, how did it go? #founders",firm_overload,1
+P033,X,Tom Costa,"CPA, Okoro & Bell CPA",2026-11-04,Tax season is coming. Message me to book your personal return before February fills up. #accounting,accountant_selling,0
+P034,X,Chloe Clarke,"Co-owner, Riverbend Dental",2026-11-19,Founders: what do you use for bookkeeping at around $1M in revenue? Our part-time bookkeeper is leaving in February. #founders,recommendation,1
+P035,LinkedIn,Tunde Moreau,"CEO, Fieldnote",2026-11-28,"Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup.",growth,1
+P036,X,Chloe Lopez,Accounting student,2026-11-26,Finished my accounting midterm. Debits and credits finally make sense! #founders,student,0
+P037,LinkedIn,Rosa Walsh,"Head of Growth, Receiptly",2026-11-03,"Tired of tax season stress? Receiptly automates receipts, reconciliation and reporting. Free trial for small businesses. (Asking for a friend. The friend is me.)",vendor_ad,0
+P038,X,Sam Adeyemi,"Head of Growth, BooksBot",2026-11-06,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with BooksBot today! #founders,vendor_ad,0
+P039,LinkedIn,Jordan Costa,"Head of Growth, CountWise",2026-11-03,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with CountWise today! Curious what others think.,vendor_ad,0
+P040,LinkedIn,Hannah Walsh,"VP Finance Transformation, Global Manufacturing Group",2026-11-24,Proud of our team for closing the books in four days across 30 entities this quarter.,enterprise,0
+P041,LinkedIn,Marco Petrov,"Owner, Ironside Fitness",2026-11-09,Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 9-person shop.,pain,1
+P042,LinkedIn,Ivan Osei,Marketing Manager,2026-11-21,Nothing like tax season to make you appreciate a shoebox full of receipts lol (Asking for a friend. The friend is me.),joke,0
+P043,X,Rosa Moreau,"Owner, Northside Physio",2026-11-19,"Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off.",off_topic,0
+P044,LinkedIn,Ben Rahman,"Head of Growth, BooksBot",2026-11-12,"Tired of tax season stress? BooksBot automates receipts, reconciliation and reporting. Free trial for small businesses. #founders",vendor_ad,0
+P045,LinkedIn,Chloe Kim,"CPA, Clearbook Advisors",2026-11-12,Tax season is coming. Message me to book your personal return before February fills up.,accountant_selling,0
+P046,X,Kofi Brooks,"CPA, Kim Tax & Advisory",2026-11-27,Tax season is coming. Message me to book your personal return before February fills up.,accountant_selling,0
+P047,X,Fatima Adeyemi,"CPA, Summit Ledger Partners",2026-11-16,Small business owners: I still have room for three new bookkeeping clients this year. Send me a note. #smallbusiness,accountant_selling,0
+P048,X,Luca Osei,"CPA, Northgate Accounting",2026-11-05,Tax season is coming. Message me to book your personal return before February fills up. #accounting,accountant_selling,0
+P049,X,Hannah Shah,Bookkeeper | Open to work,2026-11-28,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome.",job_seeker,0
+P050,X,Priya Haddad,"Owner, Fernwood Pet Grooming",2026-11-22,Accountants in April are a different species. Respect. (Asking for a friend. The friend is me.),joke,0
+P051,LinkedIn,Diego Clarke,"Owner, Greenleaf Landscaping",2026-11-21,Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 25-person shop. #accounting,pain,1
+P052,X,Wei Costa,"Owner, Pixel Forge Studio",2026-11-05,Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Pixel Forge Studio.,already_solved,0
+P053,X,Tunde Chen,"Founder, Blue Heron Yoga",2026-11-11,"Looking to replace QuickBooks for our books. 21 employees, two locations. What are people using that actually categorizes things properly? #founders",switching,1
+P054,LinkedIn,Kofi Reyes,"Owner, Atlas Mobile Repair",2026-11-28,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. Thoughts?",already_solved,0
+P055,LinkedIn,Hannah Osei,Accounting student,2026-11-28,Finished my accounting midterm. Debits and credits finally make sense!,student,0
+P056,X,Ben Lopez,Accounting student,2026-11-13,Studying for the CPA exam and bank reconciliations are my new nemesis. #founders,student,0
+P057,X,Wei Silva,"VP Finance Transformation, Global Manufacturing Group",2026-11-02,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team. #smallbusiness",enterprise,0
+P058,LinkedIn,Maya Kim,"Senior Recruiter, Finance & Accounting",2026-11-16,"Hiring: Senior Accountant, hybrid in Toronto. QuickBooks and month-end experience a must. DM me. #smallbusiness",recruiter,0
+P059,LinkedIn,Aisha Rahman,Bookkeeper | Open to work,2026-11-25,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome.",job_seeker,0
+P060,X,Ben Bell,"Co-owner, Atlas Mobile Repair",2026-11-08,Can anyone recommend a bookkeeping tool or service for a small trades business? Need something that talks to our bank and payroll.,recommendation,1
+P061,X,Aisha Bell,"Owner, Copper Kettle Cafe",2026-11-02,Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 31-person shop. #founders,pain,1
+P062,LinkedIn,Luca Costa,"CEO, Tandem Health",2026-11-29,"We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. (Asking for a friend. The friend is me.)",growth,1
+P063,LinkedIn,Maya Shah,"VP Finance Transformation, Global Manufacturing Group",2026-11-05,Proud of our team for closing the books in four days across 30 entities this quarter. #smallbusiness,enterprise,0
+P064,LinkedIn,Rosa Chen,"Owner, Greenleaf Landscaping",2026-11-03,Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Greenleaf Landscaping. (Asking for a friend. The friend is me.),already_solved,0
+P065,LinkedIn,Wei Okoro,"VP Finance Transformation, Global Manufacturing Group",2026-11-19,Proud of our team for closing the books in four days across 30 entities this quarter. Curious what others think.,enterprise,0
+P066,LinkedIn,Priya Mensah,"Owner, Copper Kettle Cafe",2026-11-29,Honest question for other owners: how many hours a month do you lose to bookkeeping? For me it's close to 15 and I resent every one of them. Thoughts?,pain,1
+P067,LinkedIn,Omar Osei,"Owner, Copper Kettle Cafe",2026-11-17,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #accounting",already_solved,0
+P068,LinkedIn,Marco Clarke,"VP Finance Transformation, Global Manufacturing Group",2026-11-16,Proud of our team for closing the books in four days across 30 entities this quarter. Thoughts?,enterprise,0
+P069,LinkedIn,Priya Kim,Accounting student,2026-11-19,Studying for the CPA exam and bank reconciliations are my new nemesis.,student,0
+P070,LinkedIn,Ivan Osei,"VP Finance Transformation, Global Manufacturing Group",2026-11-18,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team.",enterprise,0
+P071,LinkedIn,Priya Adeyemi,Bookkeeper | Open to work,2026-11-11,"Excited to share that I'm looking for my next bookkeeping role! Five years of QuickBooks and Xero experience, open to remote. #smallbusiness",job_seeker,0
+P072,X,Kofi Kim,"VP Finance Transformation, Global Manufacturing Group",2026-11-17,Proud of our team for closing the books in four days across 30 entities this quarter. #accounting,enterprise,0
+P073,X,Tom Walsh,"VP Finance Transformation, Global Manufacturing Group",2026-11-05,Proud of our team for closing the books in four days across 30 entities this quarter. #smallbusiness,enterprise,0
+P074,X,Ivan Clarke,Marketing Manager,2026-11-03,Accountants in April are a different species. Respect.,joke,0
+P075,LinkedIn,Diego Reyes,"Owner, Northside Physio",2026-11-22,Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 34-person shop.,pain,1
+P076,LinkedIn,Ben Chen,Bookkeeper | Open to work,2026-11-06,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome. Curious what others think.",job_seeker,0
+P077,X,Chloe Rahman,Bookkeeper | Open to work,2026-11-13,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome. #founders",job_seeker,0
+P078,LinkedIn,Fatima Brooks,"VP Finance Transformation, Global Manufacturing Group",2026-11-07,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team. #founders",enterprise,0
+P079,LinkedIn,Elena Nguyen,"Head of Growth, BooksBot",2026-11-25,"Tired of tax season stress? BooksBot automates receipts, reconciliation and reporting. Free trial for small businesses. #founders",vendor_ad,0
+P080,X,Jordan Bell,"Head of Growth, Receiptly",2026-11-14,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with Receiptly today!,vendor_ad,0
+P081,LinkedIn,Jordan Reyes,"Head of Growth, LedgerLeap",2026-11-10,"Tired of tax season stress? LedgerLeap automates receipts, reconciliation and reporting. Free trial for small businesses. #founders",vendor_ad,0
+P082,X,Omar Walsh,Marketing Manager,2026-11-19,Nothing like tax season to make you appreciate a shoebox full of receipts lol,joke,0
+P083,LinkedIn,Hannah Silva,"VP Finance Transformation, Global Manufacturing Group",2026-11-26,Proud of our team for closing the books in four days across 30 entities this quarter.,enterprise,0
+P084,LinkedIn,Ben Petrov,Accounting student,2026-11-27,Studying for the CPA exam and bank reconciliations are my new nemesis. Curious what others think.,student,0
+P085,LinkedIn,Amara Shah,"Senior Recruiter, Finance & Accounting",2026-11-02,"Hiring: Senior Accountant, hybrid in Toronto. QuickBooks and month-end experience a must. DM me. #smallbusiness",recruiter,0
+P086,LinkedIn,Nadia Haddad,"VP Finance Transformation, Global Manufacturing Group",2026-11-02,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team.",enterprise,0
+P087,LinkedIn,Ivan Haddad,Accounting student,2026-11-06,Finished my accounting midterm. Debits and credits finally make sense! #accounting,student,0
+P088,X,Diego Brooks,"Owner, Blue Heron Yoga",2026-11-27,"Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off. (Asking for a friend. The friend is me.)",off_topic,0
+P089,LinkedIn,Amara Chen,"Owner, Atlas Mobile Repair",2026-11-24,Grateful for every customer who walked into Atlas Mobile Repair this year. Here's to 2027! (Asking for a friend. The friend is me.),off_topic,0
+P090,LinkedIn,Elena Costa,"VP Finance Transformation, Global Manufacturing Group",2026-11-22,Proud of our team for closing the books in four days across 30 entities this quarter.,enterprise,0
+P091,LinkedIn,Tunde Walsh,"CPA, Okoro & Bell CPA",2026-11-29,Tax season is coming. Message me to book your personal return before February fills up. #smallbusiness,accountant_selling,0
+P092,LinkedIn,Omar Adeyemi,"Owner, Copper Kettle Cafe",2026-11-17,Grateful for every customer who walked into Copper Kettle Cafe this year. Here's to 2027! (Asking for a friend. The friend is me.),off_topic,0
+P093,LinkedIn,Nadia Mensah,"Senior Recruiter, Finance & Accounting",2026-11-05,We're hiring a Controller for a fast-growing client in Austin. Strong close and consolidation experience required.,recruiter,0
+P094,X,Ivan Costa,"Owner, Atlas Mobile Repair",2026-11-12,Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Atlas Mobile Repair. (Asking for a friend. The friend is me.),already_solved,0
+P095,LinkedIn,Maya Haddad,"VP Finance Transformation, Global Manufacturing Group",2026-11-20,Proud of our team for closing the books in four days across 30 entities this quarter. Thoughts?,enterprise,0
+P096,X,Amara Kim,"Co-owner, Riverbend Dental",2026-11-23,Founders: what do you use for bookkeeping at around $1M in revenue? Our part-time bookkeeper is leaving in February.,recommendation,1
+P097,X,Ben Reyes,Marketing Manager,2026-11-21,My love language is a fully reconciled bank account.,joke,0
+P098,LinkedIn,Elena Rahman,"Owner, Northside Physio",2026-11-13,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #smallbusiness",already_solved,0
+P099,X,Ivan Nguyen,"Owner, Northside Physio",2026-11-15,"Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup.",growth,1
+P100,LinkedIn,Maya Lopez,"Owner, Northside Physio",2026-11-19,Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 6-person shop. #smallbusiness,pain,1
+P101,LinkedIn,Elena Haddad,Accounting student,2026-11-11,Studying for the CPA exam and bank reconciliations are my new nemesis. Curious what others think.,student,0
+P102,X,Omar Adeyemi,"CPA, Northgate Accounting",2026-11-19,Small business owners: I still have room for three new bookkeeping clients this year. Send me a note. #smallbusiness,accountant_selling,0
+P103,X,Maya Haddad,"Head of Growth, BooksBot",2026-11-03,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with BooksBot today!,vendor_ad,0
+P104,X,Diego Adeyemi,"Owner, Greenleaf Landscaping",2026-11-20,Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Greenleaf Landscaping. (Asking for a friend. The friend is me.),already_solved,0
+P105,LinkedIn,Kofi Shah,"Owner, Harbor Lane Florals",2026-11-13,Grateful for every customer who walked into Harbor Lane Florals this year. Here's to 2027!,off_topic,0
+P106,X,Hannah Shah,Marketing Manager,2026-11-10,My love language is a fully reconciled bank account.,joke,0
+P107,LinkedIn,Amara Bell,Bookkeeper | Open to work,2026-11-03,"Excited to share that I'm looking for my next bookkeeping role! Five years of QuickBooks and Xero experience, open to remote.",job_seeker,0
+P108,LinkedIn,Kofi Nguyen,"CEO, Loopwise",2026-11-13,"Opened our second location this month. Exciting, and also our bookkeeping just doubled overnight. Time to fix our back office. #founders",growth,1
+P109,LinkedIn,Amara Bell,"Owner, Harbor Lane Florals",2026-11-11,Note to self: never let the books slide for a quarter again. Catching up on QuickBooks this week has eaten every evening.,pain,1
+P110,LinkedIn,Wei Nguyen,"Owner, Pixel Forge Studio",2026-11-27,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny.",already_solved,0
+P111,LinkedIn,Diego Clarke,"Head of Growth, BooksBot",2026-11-26,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with BooksBot today! #founders,vendor_ad,0
+P112,LinkedIn,Marco Reyes,"Owner, Blue Heron Yoga",2026-11-24,Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 4-person shop. #founders,pain,1
+P113,LinkedIn,Luca Costa,"Owner, Maple & Rye Bakery",2026-11-15,Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 25-person shop. #accounting,pain,1
+P114,X,Grace Haddad,"Owner, Maple & Rye Bakery",2026-11-08,Nothing like tax season to make you appreciate a shoebox full of receipts lol Curious what others think.,joke,0
+P115,X,Sam Kim,Marketing Manager,2026-11-17,Accountants in April are a different species. Respect. Thoughts?,joke,0
+P116,LinkedIn,Ben Bell,"Head of Growth, BooksBot",2026-11-22,"Tired of tax season stress? BooksBot automates receipts, reconciliation and reporting. Free trial for small businesses.",vendor_ad,0
+P117,LinkedIn,Priya Walsh,"CEO, Brightwire",2026-11-06,"Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup. Curious what others think.",growth,1
+P118,X,Grace Bell,"Owner, Greenleaf Landscaping",2026-11-27,"We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. #smallbusiness",growth,1
+P119,X,Ivan Silva,Product Designer,2026-11-06,Nothing like tax season to make you appreciate a shoebox full of receipts lol #founders,joke,0
+P120,X,Kofi Lopez,Bookkeeper | Open to work,2026-11-25,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome.",job_seeker,0
+P121,X,Leah Adeyemi,"Managing Partner, Northgate Accounting",2026-11-16,Tax season starts in eight weeks and half our clients still send receipts by email photo. There has to be a better workflow for small firms.,firm_overload,1
+P122,X,Tunde Shah,"Owner, Summit HVAC",2026-11-13,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny.",already_solved,0
+P123,LinkedIn,Marco Okoro,Bookkeeper | Open to work,2026-11-23,"Excited to share that I'm looking for my next bookkeeping role! Five years of QuickBooks and Xero experience, open to remote. #smallbusiness",job_seeker,0
+P124,LinkedIn,Elena Brooks,"VP Finance Transformation, Global Manufacturing Group",2026-11-07,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team. Thoughts?",enterprise,0
+P125,X,Fatima Walsh,"Owner, Copper Kettle Cafe",2026-11-20,Grateful for every customer who walked into Copper Kettle Cafe this year. Here's to 2027! #smallbusiness,off_topic,0
+P126,LinkedIn,Tunde Petrov,"Owner, Summit HVAC",2026-11-04,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #smallbusiness",already_solved,0
+P127,LinkedIn,Chloe Chen,"Senior Recruiter, Finance & Accounting",2026-11-14,"Hiring: Senior Accountant, hybrid in Toronto. QuickBooks and month-end experience a must. DM me.",recruiter,0
+P128,LinkedIn,Fatima Kim,"CPA, Summit Ledger Partners",2026-11-11,Small business owners: I still have room for three new bookkeeping clients this year. Send me a note. (Asking for a friend. The friend is me.),accountant_selling,0
+P129,LinkedIn,Marco Okoro,Accounting student,2026-11-07,Studying for the CPA exam and bank reconciliations are my new nemesis. #accounting,student,0
+P130,X,Jordan Kim,Accounting student,2026-11-02,Finished my accounting midterm. Debits and credits finally make sense!,student,0
+P131,LinkedIn,Aisha Clarke,Bookkeeper | Open to work,2026-11-07,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome. #accounting",job_seeker,0
+P132,LinkedIn,Jordan Okoro,"Owner, Pixel Forge Studio",2026-11-28,"Three months of receipts in a shoebox and our tax deadline is in six weeks. Never again. Running Pixel Forge Studio is the fun part, the bookkeeping is not.",pain,1
+P133,X,Kofi Kim,Marketing Manager,2026-11-26,Nothing like tax season to make you appreciate a shoebox full of receipts lol,joke,0
+P134,LinkedIn,Ivan Shah,"Owner, Atlas Mobile Repair",2026-11-28,Grateful for every customer who walked into Atlas Mobile Repair this year. Here's to 2027! #founders,off_topic,0
+P135,LinkedIn,Wei Silva,Bookkeeper | Open to work,2026-11-06,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome. Curious what others think.",job_seeker,0
+P136,LinkedIn,Hannah Costa,"Head of Growth, BooksBot",2026-11-12,"Tired of tax season stress? BooksBot automates receipts, reconciliation and reporting. Free trial for small businesses. #smallbusiness",vendor_ad,0
+P137,X,Ivan Shah,"Owner, Maple & Rye Bakery",2026-11-08,Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Maple & Rye Bakery.,already_solved,0
+P138,LinkedIn,Leah Nguyen,"Owner, Lumen Creative",2026-11-26,"We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. Thoughts?",growth,1
+P139,LinkedIn,Amara Kim,"Senior Recruiter, Finance & Accounting",2026-11-08,We're hiring a Controller for a fast-growing client in Austin. Strong close and consolidation experience required. #smallbusiness,recruiter,0
+P140,LinkedIn,Diego Mensah,"Owner, Maple & Rye Bakery",2026-11-17,"We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready.",growth,1
+P141,X,Diego Shah,"Head of Growth, LedgerLeap",2026-11-06,"Tired of tax season stress? LedgerLeap automates receipts, reconciliation and reporting. Free trial for small businesses.",vendor_ad,0
+P142,X,Priya Bell,"Head of Growth, Receiptly",2026-11-11,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with Receiptly today! Thoughts?,vendor_ad,0
+P143,LinkedIn,Ben Lopez,Accounting student,2026-11-05,Studying for the CPA exam and bank reconciliations are my new nemesis. #smallbusiness,student,0
+P144,LinkedIn,Marco Adeyemi,Accounting student,2026-11-03,Finished my accounting midterm. Debits and credits finally make sense! (Asking for a friend. The friend is me.),student,0
+P145,X,Rosa Nguyen,"Owner, Atlas Mobile Repair",2026-11-07,Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Atlas Mobile Repair. Curious what others think.,already_solved,0
+P146,LinkedIn,Elena Walsh,"VP Finance Transformation, Global Manufacturing Group",2026-11-03,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team. #smallbusiness",enterprise,0
+P147,X,Ivan Moreau,"Head of Growth, Receiptly",2026-11-10,"Tired of tax season stress? Receiptly automates receipts, reconciliation and reporting. Free trial for small businesses. #smallbusiness",vendor_ad,0
+P148,LinkedIn,Wei Lopez,Accounting student,2026-11-16,Studying for the CPA exam and bank reconciliations are my new nemesis. #accounting,student,0
+P149,X,Hannah Chen,"Owner, Summit HVAC",2026-11-09,"We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. #smallbusiness",growth,1
+P150,LinkedIn,Marco Chen,"VP Finance Transformation, Global Manufacturing Group",2026-11-22,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team. Thoughts?",enterprise,0
+P151,LinkedIn,Aisha Reyes,Product Designer,2026-11-20,My love language is a fully reconciled bank account. Curious what others think.,joke,0
+P152,LinkedIn,Kofi Brooks,Accounting student,2026-11-05,Finished my accounting midterm. Debits and credits finally make sense!,student,0
+P153,X,Leah Osei,Bookkeeper | Open to work,2026-11-26,"Excited to share that I'm looking for my next bookkeeping role! Five years of QuickBooks and Xero experience, open to remote. (Asking for a friend. The friend is me.)",job_seeker,0
+P154,LinkedIn,Grace Haddad,"VP Finance Transformation, Global Manufacturing Group",2026-11-09,Proud of our team for closing the books in four days across 30 entities this quarter.,enterprise,0
+P155,X,Tom Moreau,"Head of Growth, CountWise",2026-11-22,"Tired of tax season stress? CountWise automates receipts, reconciliation and reporting. Free trial for small businesses. Curious what others think.",vendor_ad,0
+P156,X,Tom Bell,"CPA, Clearbook Advisors",2026-11-17,Small business owners: I still have room for three new bookkeeping clients this year. Send me a note. Thoughts?,accountant_selling,0
+P157,X,Kofi Kim,Marketing Manager,2026-11-25,My love language is a fully reconciled bank account. #founders,joke,0
+P158,X,Omar Lopez,"VP Finance Transformation, Global Manufacturing Group",2026-11-27,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team. (Asking for a friend. The friend is me.)",enterprise,0
+P159,X,Priya Clarke,"Owner, Maple & Rye Bakery",2026-11-19,"Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off. Curious what others think.",off_topic,0
+P160,LinkedIn,Grace Mensah,"VP Finance Transformation, Global Manufacturing Group",2026-11-13,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team.",enterprise,0
+P161,LinkedIn,Maya Clarke,"Owner, Atlas Mobile Repair",2026-11-24,Note to self: never let the books slide for a quarter again. Catching up on FreshBooks this week has eaten every evening. Thoughts?,pain,1
+P162,X,Ivan Haddad,"Head of Growth, CountWise",2026-11-07,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with CountWise today!,vendor_ad,0
+P163,LinkedIn,Marco Shah,"Managing Partner, Kim Tax & Advisory",2026-11-18,Our firm took on 37 new small business clients this year and we are drowning in month-end cleanup. How are other firms handling the volume? #founders,firm_overload,1
+P164,X,Priya Adeyemi,"Senior Recruiter, Finance & Accounting",2026-11-06,"Hiring: Senior Accountant, hybrid in Toronto. QuickBooks and month-end experience a must. DM me. #smallbusiness",recruiter,0
+P165,X,Fatima Bell,"Owner, Copper Kettle Cafe",2026-11-29,Nothing like tax season to make you appreciate a shoebox full of receipts lol (Asking for a friend. The friend is me.),joke,0
+P166,LinkedIn,Kofi Clarke,Bookkeeper | Open to work,2026-11-06,"Excited to share that I'm looking for my next bookkeeping role! Five years of QuickBooks and Xero experience, open to remote. #founders",job_seeker,0
+P167,X,Aisha Costa,"Founder, Little Oak Daycare",2026-11-28,Our Xero setup is a mess after three years of workarounds. Has anyone moved to something more automated? Want it sorted before tax season. (Asking for a friend. The friend is me.),switching,1
+P168,X,Diego Haddad,"Owner, Little Oak Daycare",2026-11-06,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny.",already_solved,0
+P169,LinkedIn,Amara Okoro,Bookkeeper | Open to work,2026-11-08,"Excited to share that I'm looking for my next bookkeeping role! Five years of QuickBooks and Xero experience, open to remote. #smallbusiness",job_seeker,0
+P170,X,Fatima Kim,"Owner, Maple & Rye Bakery",2026-11-06,Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Maple & Rye Bakery. Thoughts?,already_solved,0
+P171,LinkedIn,Chloe Mensah,"Co-owner, Maple & Rye Bakery",2026-11-17,Can anyone recommend a bookkeeping tool or service for a small cafe? Need something that talks to our bank and payroll. (Asking for a friend. The friend is me.),recommendation,1
+P172,LinkedIn,Tunde Kim,"Owner, Riverbend Dental",2026-11-12,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #smallbusiness",already_solved,0
+P173,LinkedIn,Priya Reyes,"Owner, Atlas Mobile Repair",2026-11-06,Note to self: never let the books slide for a quarter again. Catching up on Xero this week has eaten every evening. Curious what others think.,pain,1
+P174,X,Leah Petrov,Accounting student,2026-11-27,Studying for the CPA exam and bank reconciliations are my new nemesis.,student,0
+P175,LinkedIn,Leah Clarke,"Owner, Summit HVAC",2026-11-20,"Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off. #smallbusiness",off_topic,0
+P176,X,Nadia Chen,"Owner, Maple & Rye Bakery",2026-11-14,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #smallbusiness",already_solved,0
+P177,X,Chloe Shah,"Co-owner, Maple & Rye Bakery",2026-11-25,Founders: what do you use for bookkeeping at around $1M in revenue? Our part-time bookkeeper is leaving in February.,recommendation,1
+P178,LinkedIn,Kofi Moreau,"CPA, Clearbook Advisors",2026-11-20,Tax season is coming. Message me to book your personal return before February fills up.,accountant_selling,0
+P179,LinkedIn,Ben Walsh,"Managing Partner, Northgate Accounting",2026-11-04,Tax season starts in eight weeks and half our clients still send receipts by email photo. There has to be a better workflow for small firms. #accounting,firm_overload,1
+P180,LinkedIn,Omar Clarke,"Owner, Pixel Forge Studio",2026-11-07,Grateful for every customer who walked into Pixel Forge Studio this year. Here's to 2027! Thoughts?,off_topic,0
+P181,LinkedIn,Chloe Okoro,"Head of Growth, BooksBot",2026-11-05,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with BooksBot today!,vendor_ad,0
+P182,LinkedIn,Nadia Osei,"CPA, Okoro & Bell CPA",2026-11-19,Tax season is coming. Message me to book your personal return before February fills up. #smallbusiness,accountant_selling,0
+P183,LinkedIn,Priya Clarke,"Owner, Ironside Fitness",2026-11-19,Note to self: never let the books slide for a quarter again. Catching up on FreshBooks this week has eaten every evening. Curious what others think.,pain,1
+P184,LinkedIn,Elena Nguyen,"Owner, Bright Path Tutoring",2026-11-13,"Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup.",growth,1
+P185,LinkedIn,Rosa Lopez,"Owner, Northside Physio",2026-11-11,"Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off. (Asking for a friend. The friend is me.)",off_topic,0
+P186,LinkedIn,Ivan Clarke,"Owner, Pixel Forge Studio",2026-11-05,Grateful for every customer who walked into Pixel Forge Studio this year. Here's to 2027! (Asking for a friend. The friend is me.),off_topic,0
+P187,LinkedIn,Wei Brooks,"Head of Growth, Receiptly",2026-11-13,"Tired of tax season stress? Receiptly automates receipts, reconciliation and reporting. Free trial for small businesses.",vendor_ad,0
+P188,LinkedIn,Tunde Kim,"VP Finance Transformation, Global Manufacturing Group",2026-11-09,Proud of our team for closing the books in four days across 30 entities this quarter. #founders,enterprise,0
+P189,LinkedIn,Tom Lopez,Accounting student,2026-11-11,Studying for the CPA exam and bank reconciliations are my new nemesis. Thoughts?,student,0
+P190,LinkedIn,Ben Nguyen,Bookkeeper | Open to work,2026-11-23,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome. Curious what others think.",job_seeker,0
+P191,LinkedIn,Priya Brooks,"Head of Growth, Receiptly",2026-11-29,"Tired of tax season stress? Receiptly automates receipts, reconciliation and reporting. Free trial for small businesses. #founders",vendor_ad,0
+P192,LinkedIn,Tom Moreau,Accounting student,2026-11-03,Studying for the CPA exam and bank reconciliations are my new nemesis. #founders,student,0
+P193,LinkedIn,Ben Nguyen,"Owner, Northside Physio",2026-11-15,My love language is a fully reconciled bank account.,joke,0
+P194,LinkedIn,Jordan Haddad,"Managing Partner, Northgate Accounting",2026-11-20,Tax season starts in eight weeks and half our clients still send receipts by email photo. There has to be a better workflow for small firms. Thoughts?,firm_overload,1
+P195,X,Rosa Walsh,Marketing Manager,2026-11-25,My love language is a fully reconciled bank account. #founders,joke,0
+P196,X,Priya Silva,"Senior Recruiter, Finance & Accounting",2026-11-15,We're hiring a Controller for a fast-growing client in Austin. Strong close and consolidation experience required.,recruiter,0
+P197,LinkedIn,Sam Petrov,"Owner, Blue Heron Yoga",2026-11-05,"Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off. Thoughts?",off_topic,0
+P198,X,Kofi Okoro,"Senior Recruiter, Finance & Accounting",2026-11-02,We're hiring a Controller for a fast-growing client in Austin. Strong close and consolidation experience required. Curious what others think.,recruiter,0
+P199,X,Priya Mensah,Accounting student,2026-11-24,Studying for the CPA exam and bank reconciliations are my new nemesis.,student,0
+P200,LinkedIn,Sam Clarke,"Co-owner, Atlas Mobile Repair",2026-11-11,Founders: what do you use for bookkeeping at around $1M in revenue? Our part-time bookkeeper is leaving in February. #smallbusiness,recommendation,1
+P201,X,Jordan Lopez,"Owner, Pixel Forge Studio",2026-11-26,"Opened our second location this month. Exciting, and also our bookkeeping just doubled overnight. Time to fix our back office.",growth,1
+P202,LinkedIn,Nadia Lopez,Accounting student,2026-11-15,Finished my accounting midterm. Debits and credits finally make sense!,student,0
+P203,LinkedIn,Kofi Osei,"Founder, Fernwood Pet Grooming",2026-11-23,"Looking to replace Xero for our books. 29 employees, two locations. What are people using that actually categorizes things properly? #founders",switching,1
+P204,X,Ben Adeyemi,"Owner, Ironside Fitness",2026-11-21,"We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. #smallbusiness",growth,1
+P205,LinkedIn,Kofi Silva,Bookkeeper | Open to work,2026-11-10,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome.",job_seeker,0
+P206,X,Sam Lopez,Bookkeeper | Open to work,2026-11-19,"Excited to share that I'm looking for my next bookkeeping role! Five years of QuickBooks and Xero experience, open to remote. Curious what others think.",job_seeker,0
+P207,LinkedIn,Elena Walsh,"Head of Growth, Receiptly",2026-11-08,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with Receiptly today! #smallbusiness,vendor_ad,0
+P208,LinkedIn,Ivan Reyes,Accounting student,2026-11-12,Finished my accounting midterm. Debits and credits finally make sense! (Asking for a friend. The friend is me.),student,0
+P209,X,Marco Okoro,"Founder, Blue Heron Yoga",2026-11-02,We have outgrown QuickBooks. Month-end takes our office manager a full week. Open to suggestions on what to switch to.,switching,1
+P210,X,Amara Walsh,"Owner, Ironside Fitness",2026-11-29,Note to self: never let the books slide for a quarter again. Catching up on Xero this week has eaten every evening. Thoughts?,pain,1
+P211,LinkedIn,Sam Adeyemi,Bookkeeper | Open to work,2026-11-12,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome.",job_seeker,0
+P212,X,Rosa Brooks,"VP Finance Transformation, Global Manufacturing Group",2026-11-26,"Our 4,000-person organization is rolling out a new ERP across 12 countries. Huge milestone for our finance transformation team. #smallbusiness",enterprise,0
+P213,X,Chloe Costa,"CPA, Northgate Accounting",2026-11-12,Tax season is coming. Message me to book your personal return before February fills up. Thoughts?,accountant_selling,0
+P214,X,Fatima Reyes,Marketing Manager,2026-11-14,My love language is a fully reconciled bank account.,joke,0
+P215,LinkedIn,Rosa Shah,"Owner, Lumen Creative",2026-11-18,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #founders",already_solved,0
+P216,LinkedIn,Amara Clarke,Marketing Manager,2026-11-27,My love language is a fully reconciled bank account. #founders,joke,0
+P217,LinkedIn,Wei Lopez,"Owner, Little Oak Daycare",2026-11-02,Honest question for other owners: how many hours a month do you lose to bookkeeping? For me it's close to 15 and I resent every one of them. #accounting,pain,1
+P218,X,Rosa Chen,Accounting student,2026-11-23,Finished my accounting midterm. Debits and credits finally make sense! (Asking for a friend. The friend is me.),student,0
+P219,LinkedIn,Chloe Brooks,"VP Finance Transformation, Global Manufacturing Group",2026-11-23,Proud of our team for closing the books in four days across 30 entities this quarter. #accounting,enterprise,0
+P220,LinkedIn,Jordan Chen,"CPA, Kim Tax & Advisory",2026-11-15,Tax season is coming. Message me to book your personal return before February fills up. (Asking for a friend. The friend is me.),accountant_selling,0
+P221,X,Priya Chen,"Owner, Little Oak Daycare",2026-11-08,"Three months of receipts in a shoebox and our tax deadline is in six weeks. Never again. Running Little Oak Daycare is the fun part, the bookkeeping is not.",pain,1
+P222,LinkedIn,Sam Mensah,Bookkeeper | Open to work,2026-11-10,"After eight great years, I'm open to new opportunities in accounting and small business finance. Referrals welcome. (Asking for a friend. The friend is me.)",job_seeker,0
+P223,LinkedIn,Tunde Mensah,"Senior Recruiter, Finance & Accounting",2026-11-24,We're hiring a Controller for a fast-growing client in Austin. Strong close and consolidation experience required. Curious what others think.,recruiter,0
+P224,LinkedIn,Rosa Chen,"Founder, Pixel Forge Studio",2026-11-06,"Looking to replace Xero for our books. 13 employees, two locations. What are people using that actually categorizes things properly?",switching,1
+P225,LinkedIn,Rosa Petrov,"Owner, Northside Physio",2026-11-24,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny.",already_solved,0
+P226,LinkedIn,Ivan Osei,"CPA, Clearbook Advisors",2026-11-23,Tax season is coming. Message me to book your personal return before February fills up. Thoughts?,accountant_selling,0
+P227,LinkedIn,Kofi Osei,"CPA, Clearbook Advisors",2026-11-08,Tax season is coming. Message me to book your personal return before February fills up. Curious what others think.,accountant_selling,0
+P228,X,Wei Lopez,"Owner, Summit HVAC",2026-11-15,"Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off. #accounting",off_topic,0
+P229,LinkedIn,Diego Chen,"Owner, Atlas Mobile Repair",2026-11-02,"Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off. Thoughts?",off_topic,0
+P230,X,Tom Lopez,Product Designer,2026-11-05,My love language is a fully reconciled bank account. Curious what others think.,joke,0
+P231,X,Priya Walsh,"Owner, Northside Physio",2026-11-06,"Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #founders",already_solved,0
+P232,LinkedIn,Elena Adeyemi,"CPA, Kim Tax & Advisory",2026-11-19,Small business owners: I still have room for three new bookkeeping clients this year. Send me a note. #founders,accountant_selling,0
+P233,LinkedIn,Jordan Costa,"Owner, Harbor Lane Florals",2026-11-02,Honest question for other owners: how many hours a month do you lose to bookkeeping? For me it's close to 15 and I resent every one of them. #founders,pain,1
+P234,LinkedIn,Kofi Brooks,"Owner, Blue Heron Yoga",2026-11-29,"We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. #founders",growth,1
+P235,LinkedIn,Elena Petrov,"CPA, Clearbook Advisors",2026-11-21,Small business owners: I still have room for three new bookkeeping clients this year. Send me a note.,accountant_selling,0
+P236,LinkedIn,Ben Brooks,"Owner, Copper Kettle Cafe",2026-11-02,Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Copper Kettle Cafe. Curious what others think.,already_solved,0
+P237,LinkedIn,Hannah Costa,"Owner, Lumen Creative",2026-11-23,Grateful for every customer who walked into Lumen Creative this year. Here's to 2027!,off_topic,0
+P238,LinkedIn,Leah Adeyemi,"Owner, Northside Physio",2026-11-13,Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Northside Physio.,already_solved,0
+P239,X,Sam Petrov,"Senior Recruiter, Finance & Accounting",2026-11-20,"Hiring: Senior Accountant, hybrid in Toronto. QuickBooks and month-end experience a must. DM me. Curious what others think.",recruiter,0
+P240,LinkedIn,Ivan Clarke,"Head of Growth, CountWise",2026-11-05,Our new AI bookkeeping feature saves small businesses 10 hours a week. Book a demo with CountWise today! Curious what others think.,vendor_ad,0
