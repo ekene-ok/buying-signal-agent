@@ -42,9 +42,11 @@ def main():
     for r in todo.itertuples():
         for attempt in range(3):
             try:
-                msg = client.messages.create(model=MODEL, max_tokens=300,
+                msg = client.messages.create(model=MODEL, max_tokens=1024,
                                              messages=[{"role": "user", "content": signals.prompt_for(r.headline, r.text)}])
-                out = signals.parse_reply(msg.content[0].text)
+                # Some models reply with a thinking block before the answer: read the text block only
+                reply = next(b.text for b in msg.content if b.type == "text")
+                out = signals.parse_reply(reply)
                 rows.append({"post_id": r.post_id, "model": MODEL, **out,
                              "input_tokens": msg.usage.input_tokens, "output_tokens": msg.usage.output_tokens})
                 break

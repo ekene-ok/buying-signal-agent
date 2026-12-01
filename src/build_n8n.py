@@ -54,7 +54,7 @@ if (LIMIT > 0) keep = keep.slice(0, LIMIT);
 return keep.map(p => ({ json: {
   post_id: p.post_id, author: p.author, headline: p.headline, platform: p.platform, text: p.text,
   request_body: {
-    model: MODEL, max_tokens: 300,
+    model: MODEL, max_tokens: 1024,
     messages: [{ role: 'user', content: PROMPT.replace('{headline}', p.headline).replace('{text}', p.text) }],
   },
 }}));
@@ -64,7 +64,8 @@ RANK = """// Read Claude's JSON reply for each post, keep the likely buyers, and
 const THRESHOLD = %(threshold)d;
 const posts = $('Filter posts and build requests').all();
 const leads = $input.all().map((r, i) => {
-  const reply = r.json.content[0].text;
+  // Some models reply with a thinking block before the answer: read the text block only
+  const reply = r.json.content.find(b => b.type === 'text').text;
   const scored = JSON.parse(reply.slice(reply.indexOf('{'), reply.lastIndexOf('}') + 1));
   return { ...posts[i].json, ...scored };
 }).filter(l => l.score >= THRESHOLD).sort((a, b) => b.score - a.score);
