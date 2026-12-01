@@ -1,0 +1,109 @@
+# Lead digest
+
+Made-up posts for Tallybook, a fictional AI bookkeeping startup. Nothing here is sent automatically: a person reads each lead and decides whether to reply.
+
+The agent has not been run yet. Add an API key and run `python src/run_agent.py`, then this file lists the agent's ranked leads with its reason and a suggested first line.
+
+## Posts flagged by keywords and rules (unranked)
+
+- **Kofi Okoro** (Owner, Greenleaf Landscaping, LinkedIn): Opened our second location this month. Exciting, and also our bookkeeping just doubled overnight. Time to fix our back office. Thoughts?
+- **Luca Reyes** (Owner, Little Oak Daycare, LinkedIn): Three months of receipts in a shoebox and our tax deadline is in six weeks. Never again. Running Little Oak Daycare is the fun part, the bookkeeping is not. #accounting
+- **Luca Adeyemi** (Owner, Ironside Fitness, X): Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup. #smallbusiness
+- **Maya Lopez** (Marketing Manager, LinkedIn): Accountants in April are a different species. Respect. #accounting
+- **Ivan Kim** (Owner, Atlas Mobile Repair, X): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. Thoughts?
+- **Sam Osei** (Founder, Northside Physio, LinkedIn): We have outgrown QuickBooks. Month-end takes our office manager a full week. Open to suggestions on what to switch to. Curious what others think.
+- **Grace Haddad** (Managing Partner, Clearbook Advisors, X): Tax season starts in eight weeks and half our clients still send receipts by email photo. There has to be a better workflow for small firms. #smallbusiness
+- **Diego Chen** (Product Designer, X): Nothing like tax season to make you appreciate a shoebox full of receipts lol (Asking for a friend. The friend is me.)
+- **Tunde Bell** (Product Designer, LinkedIn): My love language is a fully reconciled bank account.
+- **Diego Rahman** (Marketing Manager, LinkedIn): Nothing like tax season to make you appreciate a shoebox full of receipts lol #founders
+- **Rosa Haddad** (Marketing Manager, LinkedIn): Accountants in April are a different species. Respect. #accounting
+- **Tom Mensah** (Owner, Riverbend Dental, LinkedIn): Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 36-person shop.
+- **Priya Chen** (Founder, Fernwood Pet Grooming, X): We have outgrown spreadsheets. Month-end takes our office manager a full week. Open to suggestions on what to switch to. #founders
+- **Ivan Mensah** (Marketing Manager, X): Nothing like tax season to make you appreciate a shoebox full of receipts lol Curious what others think.
+- **Kofi Kim** (Managing Partner, Okoro & Bell CPA, X): Our firm took on 45 new small business clients this year and we are drowning in month-end cleanup. How are other firms handling the volume?
+- **Kofi Silva** (Managing Partner, Okoro & Bell CPA, LinkedIn): Can't find bookkeepers to hire, and client work keeps growing. Seriously looking at automation for the routine categorizing. Firms who did this, how did it go? #founders
+- **Chloe Clarke** (Co-owner, Riverbend Dental, X): Founders: what do you use for bookkeeping at around $1M in revenue? Our part-time bookkeeper is leaving in February. #founders
+- **Tunde Moreau** (CEO, Fieldnote, LinkedIn): Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup.
+- **Marco Petrov** (Owner, Ironside Fitness, LinkedIn): Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 9-person shop.
+- **Ivan Osei** (Marketing Manager, LinkedIn): Nothing like tax season to make you appreciate a shoebox full of receipts lol (Asking for a friend. The friend is me.)
+- **Priya Haddad** (Owner, Fernwood Pet Grooming, X): Accountants in April are a different species. Respect. (Asking for a friend. The friend is me.)
+- **Diego Clarke** (Owner, Greenleaf Landscaping, LinkedIn): Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 25-person shop. #accounting
+- **Wei Costa** (Owner, Pixel Forge Studio, X): Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Pixel Forge Studio.
+- **Tunde Chen** (Founder, Blue Heron Yoga, X): Looking to replace QuickBooks for our books. 21 employees, two locations. What are people using that actually categorizes things properly? #founders
+- **Kofi Reyes** (Owner, Atlas Mobile Repair, LinkedIn): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. Thoughts?
+- **Ben Bell** (Co-owner, Atlas Mobile Repair, X): Can anyone recommend a bookkeeping tool or service for a small trades business? Need something that talks to our bank and payroll.
+- **Aisha Bell** (Owner, Copper Kettle Cafe, X): Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 31-person shop. #founders
+- **Luca Costa** (CEO, Tandem Health, LinkedIn): We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. (Asking for a friend. The friend is me.)
+- **Rosa Chen** (Owner, Greenleaf Landscaping, LinkedIn): Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Greenleaf Landscaping. (Asking for a friend. The friend is me.)
+- **Priya Mensah** (Owner, Copper Kettle Cafe, LinkedIn): Honest question for other owners: how many hours a month do you lose to bookkeeping? For me it's close to 15 and I resent every one of them. Thoughts?
+- **Omar Osei** (Owner, Copper Kettle Cafe, LinkedIn): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #accounting
+- **Ivan Clarke** (Marketing Manager, X): Accountants in April are a different species. Respect.
+- **Diego Reyes** (Owner, Northside Physio, LinkedIn): Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 34-person shop.
+- **Omar Walsh** (Marketing Manager, X): Nothing like tax season to make you appreciate a shoebox full of receipts lol
+- **Ivan Costa** (Owner, Atlas Mobile Repair, X): Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Atlas Mobile Repair. (Asking for a friend. The friend is me.)
+- **Amara Kim** (Co-owner, Riverbend Dental, X): Founders: what do you use for bookkeeping at around $1M in revenue? Our part-time bookkeeper is leaving in February.
+- **Ben Reyes** (Marketing Manager, X): My love language is a fully reconciled bank account.
+- **Elena Rahman** (Owner, Northside Physio, LinkedIn): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #smallbusiness
+- **Ivan Nguyen** (Owner, Northside Physio, X): Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup.
+- **Maya Lopez** (Owner, Northside Physio, LinkedIn): Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 6-person shop. #smallbusiness
+- **Diego Adeyemi** (Owner, Greenleaf Landscaping, X): Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Greenleaf Landscaping. (Asking for a friend. The friend is me.)
+- **Hannah Shah** (Marketing Manager, X): My love language is a fully reconciled bank account.
+- **Kofi Nguyen** (CEO, Loopwise, LinkedIn): Opened our second location this month. Exciting, and also our bookkeeping just doubled overnight. Time to fix our back office. #founders
+- **Amara Bell** (Owner, Harbor Lane Florals, LinkedIn): Note to self: never let the books slide for a quarter again. Catching up on QuickBooks this week has eaten every evening.
+- **Wei Nguyen** (Owner, Pixel Forge Studio, LinkedIn): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny.
+- **Marco Reyes** (Owner, Blue Heron Yoga, LinkedIn): Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 4-person shop. #founders
+- **Luca Costa** (Owner, Maple & Rye Bakery, LinkedIn): Spent my whole Sunday matching receipts to bank transactions again. There has to be a better way to keep the books for a 25-person shop. #accounting
+- **Grace Haddad** (Owner, Maple & Rye Bakery, X): Nothing like tax season to make you appreciate a shoebox full of receipts lol Curious what others think.
+- **Sam Kim** (Marketing Manager, X): Accountants in April are a different species. Respect. Thoughts?
+- **Priya Walsh** (CEO, Brightwire, LinkedIn): Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup. Curious what others think.
+- **Grace Bell** (Owner, Greenleaf Landscaping, X): We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. #smallbusiness
+- **Ivan Silva** (Product Designer, X): Nothing like tax season to make you appreciate a shoebox full of receipts lol #founders
+- **Leah Adeyemi** (Managing Partner, Northgate Accounting, X): Tax season starts in eight weeks and half our clients still send receipts by email photo. There has to be a better workflow for small firms.
+- **Tunde Shah** (Owner, Summit HVAC, X): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny.
+- **Tunde Petrov** (Owner, Summit HVAC, LinkedIn): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #smallbusiness
+- **Jordan Okoro** (Owner, Pixel Forge Studio, LinkedIn): Three months of receipts in a shoebox and our tax deadline is in six weeks. Never again. Running Pixel Forge Studio is the fun part, the bookkeeping is not.
+- **Kofi Kim** (Marketing Manager, X): Nothing like tax season to make you appreciate a shoebox full of receipts lol
+- **Ivan Shah** (Owner, Maple & Rye Bakery, X): Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Maple & Rye Bakery.
+- **Leah Nguyen** (Owner, Lumen Creative, LinkedIn): We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. Thoughts?
+- **Diego Mensah** (Owner, Maple & Rye Bakery, LinkedIn): We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready.
+- **Rosa Nguyen** (Owner, Atlas Mobile Repair, X): Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Atlas Mobile Repair. Curious what others think.
+- **Hannah Chen** (Owner, Summit HVAC, X): We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. #smallbusiness
+- **Aisha Reyes** (Product Designer, LinkedIn): My love language is a fully reconciled bank account. Curious what others think.
+- **Kofi Kim** (Marketing Manager, X): My love language is a fully reconciled bank account. #founders
+- **Maya Clarke** (Owner, Atlas Mobile Repair, LinkedIn): Note to self: never let the books slide for a quarter again. Catching up on FreshBooks this week has eaten every evening. Thoughts?
+- **Marco Shah** (Managing Partner, Kim Tax & Advisory, LinkedIn): Our firm took on 37 new small business clients this year and we are drowning in month-end cleanup. How are other firms handling the volume? #founders
+- **Fatima Bell** (Owner, Copper Kettle Cafe, X): Nothing like tax season to make you appreciate a shoebox full of receipts lol (Asking for a friend. The friend is me.)
+- **Aisha Costa** (Founder, Little Oak Daycare, X): Our Xero setup is a mess after three years of workarounds. Has anyone moved to something more automated? Want it sorted before tax season. (Asking for a friend. The friend is me.)
+- **Diego Haddad** (Owner, Little Oak Daycare, X): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny.
+- **Fatima Kim** (Owner, Maple & Rye Bakery, X): Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Maple & Rye Bakery. Thoughts?
+- **Chloe Mensah** (Co-owner, Maple & Rye Bakery, LinkedIn): Can anyone recommend a bookkeeping tool or service for a small cafe? Need something that talks to our bank and payroll. (Asking for a friend. The friend is me.)
+- **Tunde Kim** (Owner, Riverbend Dental, LinkedIn): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #smallbusiness
+- **Priya Reyes** (Owner, Atlas Mobile Repair, LinkedIn): Note to self: never let the books slide for a quarter again. Catching up on Xero this week has eaten every evening. Curious what others think.
+- **Nadia Chen** (Owner, Maple & Rye Bakery, X): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #smallbusiness
+- **Chloe Shah** (Co-owner, Maple & Rye Bakery, X): Founders: what do you use for bookkeeping at around $1M in revenue? Our part-time bookkeeper is leaving in February.
+- **Ben Walsh** (Managing Partner, Northgate Accounting, LinkedIn): Tax season starts in eight weeks and half our clients still send receipts by email photo. There has to be a better workflow for small firms. #accounting
+- **Priya Clarke** (Owner, Ironside Fitness, LinkedIn): Note to self: never let the books slide for a quarter again. Catching up on FreshBooks this week has eaten every evening. Curious what others think.
+- **Elena Nguyen** (Owner, Bright Path Tutoring, LinkedIn): Hired our first five employees this quarter. Payroll, expenses and the books are now officially a real job. Figuring out the right setup.
+- **Ben Nguyen** (Owner, Northside Physio, LinkedIn): My love language is a fully reconciled bank account.
+- **Jordan Haddad** (Managing Partner, Northgate Accounting, LinkedIn): Tax season starts in eight weeks and half our clients still send receipts by email photo. There has to be a better workflow for small firms. Thoughts?
+- **Rosa Walsh** (Marketing Manager, X): My love language is a fully reconciled bank account. #founders
+- **Sam Clarke** (Co-owner, Atlas Mobile Repair, LinkedIn): Founders: what do you use for bookkeeping at around $1M in revenue? Our part-time bookkeeper is leaving in February. #smallbusiness
+- **Jordan Lopez** (Owner, Pixel Forge Studio, X): Opened our second location this month. Exciting, and also our bookkeeping just doubled overnight. Time to fix our back office.
+- **Kofi Osei** (Founder, Fernwood Pet Grooming, LinkedIn): Looking to replace Xero for our books. 29 employees, two locations. What are people using that actually categorizes things properly? #founders
+- **Ben Adeyemi** (Owner, Ironside Fitness, X): We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. #smallbusiness
+- **Marco Okoro** (Founder, Blue Heron Yoga, X): We have outgrown QuickBooks. Month-end takes our office manager a full week. Open to suggestions on what to switch to.
+- **Amara Walsh** (Owner, Ironside Fitness, X): Note to self: never let the books slide for a quarter again. Catching up on Xero this week has eaten every evening. Thoughts?
+- **Fatima Reyes** (Marketing Manager, X): My love language is a fully reconciled bank account.
+- **Rosa Shah** (Owner, Lumen Creative, LinkedIn): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #founders
+- **Amara Clarke** (Marketing Manager, LinkedIn): My love language is a fully reconciled bank account. #founders
+- **Wei Lopez** (Owner, Little Oak Daycare, LinkedIn): Honest question for other owners: how many hours a month do you lose to bookkeeping? For me it's close to 15 and I resent every one of them. #accounting
+- **Priya Chen** (Owner, Little Oak Daycare, X): Three months of receipts in a shoebox and our tax deadline is in six weeks. Never again. Running Little Oak Daycare is the fun part, the bookkeeping is not.
+- **Rosa Chen** (Founder, Pixel Forge Studio, LinkedIn): Looking to replace Xero for our books. 13 employees, two locations. What are people using that actually categorizes things properly?
+- **Rosa Petrov** (Owner, Northside Physio, LinkedIn): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny.
+- **Wei Lopez** (Owner, Summit HVAC, X): Three lessons from my first year running a business: hire slowly, answer every review, and take a real day off. #accounting
+- **Tom Lopez** (Product Designer, X): My love language is a fully reconciled bank account. Curious what others think.
+- **Priya Walsh** (Owner, Northside Physio, X): Shout out to our bookkeeper, who has our books closed by the 5th every single month. Worth every penny. #founders
+- **Jordan Costa** (Owner, Harbor Lane Florals, LinkedIn): Honest question for other owners: how many hours a month do you lose to bookkeeping? For me it's close to 15 and I resent every one of them. #founders
+- **Kofi Brooks** (Owner, Blue Heron Yoga, LinkedIn): We just closed our seed round! Next on the list: hiring, a real finance stack and getting our books investor-ready. #founders
+- **Ben Brooks** (Owner, Copper Kettle Cafe, LinkedIn): Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Copper Kettle Cafe. Curious what others think.
+- **Leah Adeyemi** (Owner, Northside Physio, LinkedIn): Two years since we automated our bookkeeping and I haven't opened a spreadsheet since. Best decision we made at Northside Physio.
