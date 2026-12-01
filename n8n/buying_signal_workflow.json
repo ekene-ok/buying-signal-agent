@@ -1,0 +1,142 @@
+{
+  "name": "Buying signal agent (Tallybook demo)",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Run it",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/ekene-ok/buying-signal-agent/main/data/posts.csv",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "name": "Get posts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Turn the CSV into one item per post, drop clear non-buyers, and build the request for Claude.\n// LIMIT keeps the first test cheap. Set it to 0 to score every post.\nconst LIMIT = 20;\nconst MODEL = \"claude-haiku-5-5\";\nconst EXCLUDE_HEADLINE = [\"student\", \"recruiter\", \"open to work\", \"head of growth\", \"cpa,\", \"vp finance\", \"global\"];\nconst EXCLUDE_TEXT = [\"book a demo\", \"free trial\", \"we're hiring\", \"hiring:\", \"open to new opportunities\", \"looking for my next\", \"message me to book\", \"room for three new\"];\nconst PROMPT = \"You find likely buyers for Tallybook, an AI bookkeeping product for small businesses (1 to 200 people) and for small accounting firms that keep books for them.\\n\\nRead one public post and its author's headline. Decide whether the author looks ready to buy now.\\n\\nCount as a buyer:\\n- a small business owner or founder in pain with bookkeeping, receipts, month-end or tax prep\\n- someone switching away from their current tool or asking for a recommendation\\n- a growth event that makes the books harder (funding, new location, first hires)\\n- an owner or partner of a small accounting firm struggling with client volume or hiring\\n\\nNot a buyer: job seekers, recruiters, students, other software vendors, accountants selling their own services, large companies (over 200 people), jokes, and people who say the problem is already solved.\\n\\nReply with JSON only, no other text:\\n{\\\"buyer\\\": true or false, \\\"score\\\": 0 to 100, \\\"signal\\\": \\\"pain\\\" | \\\"switching\\\" | \\\"recommendation\\\" | \\\"growth\\\" | \\\"firm_overload\\\" | \\\"none\\\", \\\"reason\\\": \\\"one short sentence\\\", \\\"first_line\\\": \\\"one friendly opening line for a reply, under 25 words, that refers to what they wrote and does not pitch\\\"}\\n\\nHeadline: {headline}\\nPost: {text}\";\n\nfunction parseCsv(text) {\n  const rows = []; let row = []; let field = ''; let quoted = false;\n  for (let i = 0; i < text.length; i++) {\n    const c = text[i];\n    if (quoted) {\n      if (c === '\"' && text[i + 1] === '\"') { field += '\"'; i++; }\n      else if (c === '\"') { quoted = false; }\n      else { field += c; }\n    } else if (c === '\"') { quoted = true; }\n    else if (c === ',') { row.push(field); field = ''; }\n    else if (c === '\\n') { row.push(field); rows.push(row); row = []; field = ''; }\n    else if (c !== '\\r') { field += c; }\n  }\n  if (field || row.length) { row.push(field); rows.push(row); }\n  const head = rows.shift();\n  return rows.filter(r => r.length === head.length).map(r => Object.fromEntries(head.map((h, i) => [h, r[i]])));\n}\n\nconst posts = parseCsv($input.first().json.data);\nlet keep = posts.filter(p => {\n  const h = p.headline.toLowerCase(); const t = p.text.toLowerCase();\n  return !EXCLUDE_HEADLINE.some(x => h.includes(x)) && !EXCLUDE_TEXT.some(x => t.includes(x));\n});\nif (LIMIT > 0) keep = keep.slice(0, LIMIT);\n\nreturn keep.map(p => ({ json: {\n  post_id: p.post_id, author: p.author, headline: p.headline, platform: p.platform, text: p.text,\n  request_body: {\n    model: MODEL, max_tokens: 300,\n    messages: [{ role: 'user', content: PROMPT.replace('{headline}', p.headline).replace('{text}', p.text) }],\n  },\n}}));\n"
+      },
+      "name": "Filter posts and build requests",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.request_body) }}",
+        "options": {
+          "batching": {
+            "batch": {
+              "batchSize": 5,
+              "batchInterval": 2000
+            }
+          }
+        }
+      },
+      "name": "Score with Claude",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Read Claude's JSON reply for each post, keep the likely buyers, and write a digest for a person to review.\nconst THRESHOLD = 70;\nconst posts = $('Filter posts and build requests').all();\nconst leads = $input.all().map((r, i) => {\n  const reply = r.json.content[0].text;\n  const scored = JSON.parse(reply.slice(reply.indexOf('{'), reply.lastIndexOf('}') + 1));\n  return { ...posts[i].json, ...scored };\n}).filter(l => l.score >= THRESHOLD).sort((a, b) => b.score - a.score);\n\nconst digest = leads.map(l =>\n  `${l.author}, ${l.headline} (${l.platform}, score ${l.score}, ${l.signal})\\n\"${l.text}\"\\nWhy: ${l.reason}\\nSuggested first line: ${l.first_line}`\n).join('\\n\\n');\n\nreturn [{ json: { lead_count: leads.length, digest, leads: leads.map(({ request_body, ...l }) => l) } }];\n"
+      },
+      "name": "Rank likely buyers",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Run it": {
+      "main": [
+        [
+          {
+            "node": "Get posts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get posts": {
+      "main": [
+        [
+          {
+            "node": "Filter posts and build requests",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter posts and build requests": {
+      "main": [
+        [
+          {
+            "node": "Score with Claude",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Score with Claude": {
+      "main": [
+        [
+          {
+            "node": "Rank likely buyers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
