@@ -38,22 +38,27 @@ def main():
     b.credit(fig, SRC)
     b.save(fig, OUT / "01_posts_read_per_buyer.png")
 
-    # 2. What the false alarms are, after the rules
+    # 2. What the false alarms are after the rules, and what the agent cleared
     f = pd.read_csv(RES / "flags.csv")
-    left = f[f.keywords_and_rules & (f.true_buyer == 0)].true_signal.value_counts()
     label = {"joke": "Jokes about tax season", "already_solved": "Owners whose books are sorted",
-             "off_topic": "Off-topic owner posts", "vendor_ad": "Other vendors' ads", "student": "Students",
-             "job_seeker": "Job seekers", "accountant_selling": "Accountants selling services",
-             "enterprise": "Large companies", "recruiter": "Recruiters"}
-    s = left.sort_values(ascending=False)
-    fig, ax = b.chart(height=1.2 + 0.8 * len(s), label_in=2.6)
-    b.titles(fig, "After the rules, the false alarms are posts only a careful reader can sort out",
-             "Posts flagged by keywords plus rules that are not real buyers")
-    b.hbar(ax, [label.get(k, k) for k in s.index], list(s.values), set(range(len(s))) if len(s) < 3 else {0, 1},
-           lambda v: f"{int(v)}", HL, room=0.4)
+             "off_topic": "Off-topic owner posts"}
+    left = f[f.keywords_and_rules & (f.true_buyer == 0)].true_signal.value_counts().sort_values(ascending=False)
+    names = [label.get(k, k) for k in left.index]
+    if has_agent:
+        after = f[f.agent & (f.true_buyer == 0)].true_signal.value_counts().reindex(left.index).fillna(0)
+        fig, ax = b.chart(height=1.6 + 1.0 * len(left), label_in=2.6)
+        b.titles(fig, f"The agent cleared {int(left.sum() - after.sum())} of the {int(left.sum())} false alarms "
+                      "the rules left behind",
+                 "Posts flagged that are not real buyers, after the rules and after the agent")
+        b.paired_hbar(ax, names, list(left.values), list(after.values), {0, 1}, lambda v: f"{int(v)}", HL,
+                      names=("After rules", "After agent"))
+    else:
+        fig, ax = b.chart(height=1.2 + 0.8 * len(left), label_in=2.6)
+        b.titles(fig, "After the rules, the false alarms are posts only a careful reader can sort out",
+                 "Posts flagged by keywords plus rules that are not real buyers")
+        b.hbar(ax, names, list(left.values), {0, 1}, lambda v: f"{int(v)}", HL, room=0.4)
     b.credit(fig, SRC)
     b.save(fig, OUT / "02_false_alarms_left.png")
-
 
 if __name__ == "__main__":
     main()

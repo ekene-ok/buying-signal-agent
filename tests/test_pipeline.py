@@ -42,6 +42,7 @@ def test_comparison_numbers():
     c = pd.read_csv(ROOT / "results" / "method_comparison.csv").set_index("method")
     assert c.loc["keywords", "posts_read_per_buyer"] == 3.85
     assert c.loc["keywords_and_rules", "posts_read_per_buyer"] == 1.87
+    assert c.loc["agent", "buyers_found"] == 54 and c.loc["agent", "false_alarms"] == 1
 
 
 def test_n8n_workflow_uses_the_same_prompt_and_rules():

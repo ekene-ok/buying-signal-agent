@@ -57,7 +57,7 @@ def digest(p, has_agent):
         for r in p[p.keywords_and_rules].itertuples():
             lines.append(f"- **{r.author}** ({r.headline}, {r.platform}): {r.text}")
         return "\n".join(lines) + "\n"
-    top = p[p.agent].sort_values("score", ascending=False)
+    top = p[p.agent].sort_values(["score", "post_id"], ascending=[False, True], kind="mergesort")
     lines += [f"{len(top)} leads scored {AGENT_THRESHOLD} or higher, strongest first.", ""]
     for r in top.itertuples():
         lines += [f"## {r.author}, {r.headline} ({r.platform}, score {int(r.score)}, {r.signal})", "",
